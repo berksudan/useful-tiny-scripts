@@ -46,7 +46,7 @@ echo_info "The files which contain whitespaces has been renamed.."
 
 # The Installation of the package `findimagedupes`
 echo_info "Installing 'findimagedupes' if not installed.."
-sudo apt install findimagedupes
+command -v findimagedupes >/dev/null || sudo apt install findimagedupes
 
 # Execute the command and store its output in a variable
 echo_info "The output of 'findimagedupes' is being retrieved.."
