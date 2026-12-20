@@ -1,2 +1,3 @@
 /pdfs/*
+!/pdfs/.gitkeep
 /merged_with_bookmarks.pdf
