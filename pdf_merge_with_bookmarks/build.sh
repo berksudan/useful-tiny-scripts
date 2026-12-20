@@ -20,5 +20,5 @@ python3 -m pip install --upgrade pip
 pip --version
 
 # Install dependencies
-pip install PyPDF2==3.0.1
-pip install pycryptodome==3.20.0
+pip install pypdf
+pip install reportlab
