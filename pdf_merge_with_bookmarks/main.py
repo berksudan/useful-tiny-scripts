@@ -6,6 +6,11 @@ from pypdf import PdfWriter
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 
+from enum import StrEnum, auto
+
+
+class BookmarkNameMode(StrEnum):
+  SAME_AS_FILENAME = auto()
 
 @dataclass(frozen=True, kw_only=True, slots=True)
 class FilePathWithBookmark:
